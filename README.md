@@ -15,7 +15,7 @@
 
 Desenvolvo sistemas na **Claivor** e sou sócio da **Vercuno**. Sou formado em Análise e Desenvolvimento de Sistemas pela Faculdade Senac PE. Trabalho com aplicações web, automações e integrações que simplificam tarefas do dia a dia.
 
-Neste portfólio estão **15 projetos**, minha trajetória profissional, formação, certificados e currículo. O site está disponível em **português e inglês**. [Trajetória profissional](https://rafaeladsdev.com/#experience) · [Tecnologias e ferramentas](https://rafaeladsdev.com/#stack)
+Neste portfólio estão **19 projetos**, minha trajetória profissional, formação, certificados e currículo. O site está disponível em **português e inglês**. [Trajetória profissional](https://rafaeladsdev.com/#experience) · [Tecnologias e ferramentas](https://rafaeladsdev.com/#stack)
 
 ## Projetos selecionados
 
@@ -40,6 +40,10 @@ Neste portfólio estão **15 projetos**, minha trajetória profissional, formaç
 
 | Projeto | O que foi entregue |
 | --- | --- |
+| [Sofá On](https://grupo.srv1113578.stayx.cloud/) | Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir) |
+| [Lance 5](https://camp.srv1113578.stayx.cloud/) | Leilão ao vivo para montar times de League of Legends. [Código-fonte](https://github.com/RafaelADSdev/Lance5) |
+| [Vercuno Mail](https://mail.vercuno.com.br/login) | Edição autohospedada do Mailflare com webmail, agenda e arquivos. [Código-fonte](https://github.com/RafaelADSdev/VercunoMail) |
+| [Marly Cestas e Flores](https://marly.srv1113578.stayx.cloud/) | Catálogo de floricultura com busca e pedidos pelo WhatsApp. [Código-fonte](https://github.com/RafaelADSdev/catalogo-flor) |
 | [Vercuno](https://vercuno.com.br/) | Site da empresa com serviços e estudos de caso sobre produtos digitais. |
 | [Suzzy Alves Fotografia](https://fotografia-flax.vercel.app/) | Portfólio de ensaios com galerias por categoria e agendamento pelo WhatsApp. |
 | [Psicologia Caio](https://psicologocaio.vercel.app/) | Site institucional para apresentar o psicólogo e facilitar o contato para atendimento online. |
