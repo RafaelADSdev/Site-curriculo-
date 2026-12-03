@@ -424,7 +424,7 @@ summary::marker { content: ""; }
 
 .feature-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: clamp(20px, 2.5vw, 38px);
 }
 
@@ -468,7 +468,7 @@ summary::marker { content: ""; }
 }
 
 .project-heading h3, .project-heading h4 {
-    font-size: clamp(1.65rem, 2.8vw, 3rem);
+    font-size: clamp(2.05rem, 3.4vw, 3.55rem);
     font-weight: 800;
     line-height: 1;
     letter-spacing: -.024em;
@@ -936,7 +936,6 @@ details[open]:not([data-disclosure-closing]) > summary .icon { transform: rotate
 @media (max-width: 980px) {
     .work-intro { align-items: start; }
     .work-intro p { align-self: end; }
-    .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .sites-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
     .project-site .project-heading h4 { font-size: clamp(1.3rem, 2.8vw, 1.9rem); }
     .profile-layout { gap: 32px; }

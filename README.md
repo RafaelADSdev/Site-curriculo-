@@ -22,15 +22,14 @@ Neste portfólio estão **19 projetos**, minha trajetória profissional, formaç
 - **[Vercuno Mail](https://mail.vercuno.com.br/login)** — Edição autohospedada do Mailflare com webmail, agenda e arquivos. [Código-fonte](https://github.com/RafaelADSdev/VercunoMail)
 - **[Sofá On](https://grupo.srv1113578.stayx.cloud/)** — Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir)
 - **[Flow Focus](https://github.com/RafaelADSdev/Flow-focus)** — Distribuição e auditoria de oportunidades comerciais com integração ao Bitrix24 e painel de produtividade.
-- **[Zelo](https://vercuno.com.br/portfolio/zelo)** — Atendimento via WhatsApp com catálogo, histórico de conversas e respostas automatizadas. [Código-fonte](https://github.com/RafaelADSdev/Zelo)
 
 ### Outros projetos publicados
 
 | Projeto | O que foi entregue |
 | --- | --- |
 | [Prumo Financeiro](https://vercuno.com.br/portfolio/prumo) | Gestão financeira com fluxo de caixa, clientes e agenda de serviços. [Código-fonte](https://github.com/RafaelADSdev/prumo) |
+| [Zelo](https://vercuno.com.br/portfolio/zelo) | Atendimento via WhatsApp com catálogo, histórico de conversas e respostas automatizadas. [Código-fonte](https://github.com/RafaelADSdev/Zelo) |
 | [Lance 5](https://camp.srv1113578.stayx.cloud/) | Leilão ao vivo para montar times de League of Legends. [Código-fonte](https://github.com/RafaelADSdev/Lance5) |
-| [Marly Cestas e Flores](https://marly.srv1113578.stayx.cloud/) | Catálogo de floricultura com busca e pedidos pelo WhatsApp. [Código-fonte](https://github.com/RafaelADSdev/catalogo-flor) |
 | [Vercuno](https://vercuno.com.br/) | Site da empresa com serviços e estudos de caso sobre produtos digitais. |
 
 ### Projetos corporativos e acadêmicos
@@ -42,6 +41,7 @@ A seção abre expandida e reúne os detalhes de projetos como **Flow Focus**, *
 | [Suzzy Alves Fotografia](https://fotografia-flax.vercel.app/) | Portfólio de ensaios com galerias por categoria e agendamento pelo WhatsApp. |
 | [Psicologia Caio](https://psicologocaio.vercel.app/) | Site institucional para apresentar o psicólogo e facilitar o contato para atendimento online. |
 | [Náutica Engenharia](https://nauticaengenharia.vercel.app/) | Site de serviços de engenharia, com projetos e solicitação de orçamento pelo WhatsApp. |
+| [Marly Cestas e Flores](https://marly.srv1113578.stayx.cloud/) | Catálogo de floricultura com busca e pedidos pelo WhatsApp. [Código-fonte](https://github.com/RafaelADSdev/catalogo-flor) |
 
 ## Como o portfólio foi feito
 
