@@ -20,7 +20,7 @@ Neste portfólio estão **19 projetos**, minha trajetória profissional, formaç
 ## Projetos selecionados
 
 - **[Vercuno Mail](https://mail.vercuno.com.br/login)** — Edição autohospedada do Mailflare com webmail, agenda e arquivos. [Código-fonte](https://github.com/RafaelADSdev/VercunoMail)
-- **[Sofá On](https://grupo.srv1113578.stayx.cloud/)** — Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir)
+- **[Sofá On](https://sofaon.vercuno.com.br/)** — Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir)
 - **[Flow Focus](https://github.com/RafaelADSdev/Flow-focus)** — Distribuição e auditoria de oportunidades comerciais com integração ao Bitrix24 e painel de produtividade.
 
 ### Outros projetos publicados
