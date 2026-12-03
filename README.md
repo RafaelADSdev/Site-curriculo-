@@ -32,11 +32,16 @@ Neste portfólio estão **19 projetos**, minha trajetória profissional, formaç
 | [Lance 5](https://camp.srv1113578.stayx.cloud/) | Leilão ao vivo para montar times de League of Legends. [Código-fonte](https://github.com/RafaelADSdev/Lance5) |
 | [Marly Cestas e Flores](https://marly.srv1113578.stayx.cloud/) | Catálogo de floricultura com busca e pedidos pelo WhatsApp. [Código-fonte](https://github.com/RafaelADSdev/catalogo-flor) |
 | [Vercuno](https://vercuno.com.br/) | Site da empresa com serviços e estudos de caso sobre produtos digitais. |
+
+### Projetos corporativos e acadêmicos
+
+A seção abre expandida e reúne os detalhes de projetos como **Flow Focus**, **Central de Demandas** e **HubCore Dashboard**, além dos sites de clientes abaixo. [Explorar projetos corporativos e acadêmicos](https://rafaeladsdev.com/#archive)
+
+| Site de cliente | O que foi entregue |
+| --- | --- |
 | [Suzzy Alves Fotografia](https://fotografia-flax.vercel.app/) | Portfólio de ensaios com galerias por categoria e agendamento pelo WhatsApp. |
 | [Psicologia Caio](https://psicologocaio.vercel.app/) | Site institucional para apresentar o psicólogo e facilitar o contato para atendimento online. |
 | [Náutica Engenharia](https://nauticaengenharia.vercel.app/) | Site de serviços de engenharia, com projetos e solicitação de orçamento pelo WhatsApp. |
-
-A seção de projetos corporativos e acadêmicos abre expandida e reúne nove trabalhos, incluindo os detalhes do **Flow Focus**, da **Central de Demandas** e do **HubCore Dashboard**. [Explorar projetos corporativos e acadêmicos](https://rafaeladsdev.com/#archive)
 
 ## Como o portfólio foi feito
 
