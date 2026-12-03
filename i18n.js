@@ -130,6 +130,10 @@ const translations = {
             title: 'Projetos selecionados',
             subtitle: 'Sistemas, automações e sites que desenvolvi.',
             moreSites: 'Outros projetos publicados',
+            clientSites: 'Sites de clientes',
+            flowCategory: 'Sistema comercial',
+            flowDesc: 'Distribuição e auditoria de oportunidades comerciais, com integração ao Bitrix24 e painel de produtividade.',
+            flowAlt: 'Logotipo da plataforma Flow Focus',
             archive: 'Projetos corporativos e acadêmicos',
             archiveIntro: 'Dashboards, integrações e outros projetos da minha trajetória.',
             filterLabel: 'Filtrar projetos',
@@ -375,6 +379,10 @@ const translations = {
             title: 'Selected projects',
             subtitle: 'Systems, automations, and websites I’ve built.',
             moreSites: 'More live projects',
+            clientSites: 'Client websites',
+            flowCategory: 'Sales operations',
+            flowDesc: 'Distribution and auditing of sales opportunities, with Bitrix24 integration and a productivity dashboard.',
+            flowAlt: 'Flow Focus platform logo',
             archive: 'Corporate and academic projects',
             archiveIntro: 'Dashboards, integrations, and other projects from my career.',
             filterLabel: 'Filter projects',
@@ -491,14 +499,13 @@ const translations = {
     }
 };
 
-const STORAGE_KEY = 'site-lang';
 const TRANSLATED_ATTRIBUTES = [
     ['data-i18n-placeholder', 'placeholder'],
     ['data-i18n-aria', 'aria-label'],
     ['data-i18n-alt', 'alt'],
     ['data-i18n-title', 'title']
 ];
-let currentLang = 'en';
+let currentLang = 'pt';
 
 function getNestedValue(obj, path) {
     return path.split('.').reduce((acc, key) => acc?.[key], obj);
@@ -563,11 +570,6 @@ function isSupportedLanguage(lang) {
 function setLanguage(lang) {
     if (!isSupportedLanguage(lang)) return;
     currentLang = lang;
-    try {
-        window.localStorage.setItem(STORAGE_KEY, lang);
-    } catch {
-        // Keep the selection for this page when storage is unavailable.
-    }
     applyTranslations();
     document.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
 }
@@ -577,13 +579,6 @@ function toggleLanguage() {
 }
 
 function initI18n() {
-    try {
-        const saved = window.localStorage.getItem(STORAGE_KEY);
-        if (isSupportedLanguage(saved)) currentLang = saved;
-    } catch {
-        // Use the default language when storage is unavailable.
-    }
-
     document.querySelectorAll('[data-language]').forEach((button) => {
         button.addEventListener('click', () => setLanguage(button.dataset.language));
     });

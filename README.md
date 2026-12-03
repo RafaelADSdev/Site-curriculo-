@@ -15,41 +15,28 @@
 
 Desenvolvo sistemas na **Claivor** e sou sócio da **Vercuno**. Sou formado em Análise e Desenvolvimento de Sistemas pela Faculdade Senac PE. Trabalho com aplicações web, automações e integrações que simplificam tarefas do dia a dia.
 
-Neste portfólio estão **19 projetos**, minha trajetória profissional, formação, certificados e currículo. O site está disponível em **português e inglês**. [Trajetória profissional](https://rafaeladsdev.com/#experience) · [Tecnologias e ferramentas](https://rafaeladsdev.com/#stack)
+Neste portfólio estão **19 projetos**, minha trajetória profissional, formação, certificados e currículo. O site abre em **português** e pode ser alternado para **inglês** pelo menu. [Trajetória profissional](https://rafaeladsdev.com/#experience) · [Tecnologias e ferramentas](https://rafaeladsdev.com/#stack)
 
 ## Projetos selecionados
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://vercuno.com.br/portfolio/prumo"><img src="./assets/projects/prumo.webp" alt="Visão geral do painel financeiro do Prumo" width="100%"></a>
-      <h3>Prumo Financeiro</h3>
-      <p>Gestão financeira com fluxo de caixa, cadastro de clientes e agenda de serviços.</p>
-      <p><sub><strong>Next.js · TypeScript · Prisma</strong></sub></p>
-      <p><a href="https://vercuno.com.br/portfolio/prumo">Estudo de caso</a> · <a href="https://github.com/RafaelADSdev/prumo">Código-fonte</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://vercuno.com.br/portfolio/zelo"><img src="./assets/projects/zelo.webp" alt="Painel de atendimento do Zelo com conversas de exemplo" width="100%"></a>
-      <h3>Zelo</h3>
-      <p>Atendimento via WhatsApp com catálogo, histórico de conversas e respostas automatizadas.</p>
-      <p><sub><strong>Node.js · WhatsApp · PWA</strong></sub></p>
-      <p><a href="https://vercuno.com.br/portfolio/zelo">Estudo de caso</a> · <a href="https://github.com/RafaelADSdev/Zelo">Código-fonte</a></p>
-    </td>
-  </tr>
-</table>
+- **[Vercuno Mail](https://mail.vercuno.com.br/login)** — Edição autohospedada do Mailflare com webmail, agenda e arquivos. [Código-fonte](https://github.com/RafaelADSdev/VercunoMail)
+- **[Sofá On](https://grupo.srv1113578.stayx.cloud/)** — Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir)
+- **[Flow Focus](https://github.com/RafaelADSdev/Flow-focus)** — Distribuição e auditoria de oportunidades comerciais com integração ao Bitrix24 e painel de produtividade.
+
+### Outros projetos publicados
 
 | Projeto | O que foi entregue |
 | --- | --- |
-| [Sofá On](https://grupo.srv1113578.stayx.cloud/) | Salas por código com compartilhamento simultâneo de telas, voz e chat. [Código-fonte](https://github.com/RafaelADSdev/transmitir) |
+| [Prumo Financeiro](https://vercuno.com.br/portfolio/prumo) | Gestão financeira com fluxo de caixa, clientes e agenda de serviços. [Código-fonte](https://github.com/RafaelADSdev/prumo) |
+| [Zelo](https://vercuno.com.br/portfolio/zelo) | Atendimento via WhatsApp com catálogo, histórico de conversas e respostas automatizadas. [Código-fonte](https://github.com/RafaelADSdev/Zelo) |
 | [Lance 5](https://camp.srv1113578.stayx.cloud/) | Leilão ao vivo para montar times de League of Legends. [Código-fonte](https://github.com/RafaelADSdev/Lance5) |
-| [Vercuno Mail](https://mail.vercuno.com.br/login) | Edição autohospedada do Mailflare com webmail, agenda e arquivos. [Código-fonte](https://github.com/RafaelADSdev/VercunoMail) |
 | [Marly Cestas e Flores](https://marly.srv1113578.stayx.cloud/) | Catálogo de floricultura com busca e pedidos pelo WhatsApp. [Código-fonte](https://github.com/RafaelADSdev/catalogo-flor) |
 | [Vercuno](https://vercuno.com.br/) | Site da empresa com serviços e estudos de caso sobre produtos digitais. |
 | [Suzzy Alves Fotografia](https://fotografia-flax.vercel.app/) | Portfólio de ensaios com galerias por categoria e agendamento pelo WhatsApp. |
 | [Psicologia Caio](https://psicologocaio.vercel.app/) | Site institucional para apresentar o psicólogo e facilitar o contato para atendimento online. |
 | [Náutica Engenharia](https://nauticaengenharia.vercel.app/) | Site de serviços de engenharia, com projetos e solicitação de orçamento pelo WhatsApp. |
 
-O arquivo do portfólio reúne outros nove trabalhos corporativos e acadêmicos, incluindo **Flow Focus**, **Central de Demandas** e **HubCore Dashboard**, com filtros de front-end e dados/BI. [Explorar o arquivo de projetos](https://rafaeladsdev.com/#archive)
+A seção de projetos corporativos e acadêmicos abre expandida e reúne nove trabalhos, incluindo os detalhes do **Flow Focus**, da **Central de Demandas** e do **HubCore Dashboard**. [Explorar projetos corporativos e acadêmicos](https://rafaeladsdev.com/#archive)
 
 ## Como o portfólio foi feito
 
